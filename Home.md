@@ -8,9 +8,19 @@ This wiki covers data structures, PySpark, Scala, and Big Data engineering conce
 
 ## Apache NiFI 
 
-## Aapche Kafka 
+## Apache Kafka 
 
 ## Apache Airflow 
+
+## Change data Capture (CDC) 
+
+## Normalization 
+
+## Open file format 
+
+## Delta lake 
+
+## Apache Iceberg 
 
 ## MIMIO 
 
